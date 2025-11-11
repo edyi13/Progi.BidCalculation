@@ -1,0 +1,6 @@
+@Progi.BidCalculation.Api_HostAddress = http://localhost:5182
+
+GET {{Progi.BidCalculation.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
